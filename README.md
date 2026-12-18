@@ -33,10 +33,4 @@ lib/
   screens/todo_detail_screen.dart
 ```
 
-## Run
 
-```
-flutter create .
-flutter pub get
-flutter run
-```
