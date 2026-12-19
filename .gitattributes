@@ -1,0 +1,6 @@
+# Exclude Flutter native platform boilerplate from language statistics
+windows/** linguist-generated
+linux/** linguist-generated
+macos/** linguist-generated
+ios/** linguist-generated
+android/** linguist-generated
