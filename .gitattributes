@@ -1,5 +1,2 @@
-windows/** linguist-generated
-linux/** linguist-generated
-macos/** linguist-generated
-ios/** linguist-generated
-android/** linguist-generated
+* linguist-detectable=false
+*.dart linguist-detectable=true
